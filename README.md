@@ -4,6 +4,23 @@ Repeatable paper (ACM SIGCOMM Computer Communication Review); its appendix says 
 
 The paper measures how Linux grows the TCP congestion window after a short flight (plain TCP, 13 configurations, four kernels, three CPUs), refutes with predictions fixed in advance a larger-window explanation of a model error, and shows with an intervention that the TLS session ticket, a write of its own, enlarges the server's window through acknowledgments that the kernel processes while the sender is window-limited; a model that keeps that window at ten errs toward too much latency. It uses the per-segment transport model of the authors' preprint on full handshakes (Zenodo, doi:10.5281/zenodo.24312834; `Simulation/pqc_sim.py`) and can be read without it.
 
+## Zenodo records
+
+| Record | DOI | Zenodo page |
+|---|---|---|
+| **This archive, version l1-v1.3** (code, data, predictions, paper and supplement) | [10.5281/zenodo.24552655](https://doi.org/10.5281/zenodo.24552655) | <https://zenodo.org/records/24552655> |
+| This archive, all versions (leads to the newest) | [10.5281/zenodo.24355942](https://doi.org/10.5281/zenodo.24355942) | <https://zenodo.org/records/24355942> |
+| Raw kernel traces and packet captures, all versions (leads to the newest) | [10.5281/zenodo.24384872](https://doi.org/10.5281/zenodo.24384872) | <https://zenodo.org/records/24384872> |
+| Raw traces: ticket tests of 1 and 2 November 2026 | [10.5281/zenodo.24384873](https://doi.org/10.5281/zenodo.24384873) | <https://zenodo.org/records/24384873> |
+| Raw traces: clock-safe repeat of 21 November 2026 | [10.5281/zenodo.24419058](https://doi.org/10.5281/zenodo.24419058) | <https://zenodo.org/records/24419058> |
+| Raw traces: Arm repeat, rounds 3 to 3d, repetitions of 25 and 26 November 2026 | [10.5281/zenodo.24552433](https://doi.org/10.5281/zenodo.24552433) | <https://zenodo.org/records/24552433> |
+| Preprint on full handshakes and its transport model, version paper1-v1.4.1 | [10.5281/zenodo.24312834](https://doi.org/10.5281/zenodo.24312834) | <https://zenodo.org/records/24312834> |
+
+## For reviewers
+- Paper: `paper2_short/CCR_repeatable/main.pdf`. Supplement (18 pages): [`paper2_short/CCR_repeatable/supplement_ack.pdf`](paper2_short/CCR_repeatable/supplement_ack.pdf).
+- Level 1, numbers, tables, figures and the analyses whose data are included (minutes, no root): install the Python packages of `requirements.txt` (on Ubuntu 24.04 in a virtual environment, see `REQUIREMENTS.md`), then run `bash reproduce_l1.sh` in this directory. A successful run ends with `all checks passed`. The two PDFs are rebuilt only if `latexmk` and the `acmart` class are installed.
+- Level 2, analyses from the raw kernel traces (separate Zenodo records, see below), and Level 3, new measurements (bare-metal x86-64 Linux, root): the appendix "Reproducing the Key Results" of the paper and `REQUIREMENTS.md`.
+
 [`CODE_GUIDE.md`](CODE_GUIDE.md): what every code file does (input, output) and what the scenario names (G9 to G24), stages, rounds and criteria letters mean.
 
 ## Requirements

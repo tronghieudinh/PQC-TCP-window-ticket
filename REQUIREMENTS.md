@@ -1,6 +1,6 @@
 # Requirements
 
-What a computer needs before the commands of the paper's appendix ("Repeating the Key Results") will run. The package names are those of Ubuntu 24.04 and Linux Mint 22; other distributions need the equivalents. Each level lists only what that level needs.
+What a computer needs before the commands of the paper's appendix ("Reproducing the Key Results") will run. The package names are those of Ubuntu 24.04 and Linux Mint 22; other distributions need the equivalents. Each level lists only what that level needs.
 
 ## Level 1: numbers, tables and figures (no root once the packages are installed)
 
