@@ -9,6 +9,11 @@
 *.synctex.gz
 __pycache__/
 *.pyc
+# figures that make_assets_short.py also writes and the paper does not include
+paper2_short/Latex/figures/fig_window.pdf
+paper2_short/Latex/figures/fig_stagec.pdf
+paper2_short/Latex/figures/fig_k7_points.pdf
+paper2_short/Latex/figures/fig_cells_map.pdf
 # test keys and built binaries of level 3 (appendix of the paper): never commit them
 *.key
 Measurements/certs/
